@@ -32,7 +32,7 @@ Descripción
 > HTML
 Descripción
 ```html
-          <ul class="list-of-checkbox">
+<ul class="list-of-checkbox">
     <li class="list-of-checkbox__item">
         <label class="label">
             <input class="check check-A" type="checkbox" checked="true" name="check-A" />
