@@ -5,6 +5,7 @@ Checkbox.css es un conjunto de estilos útiles para estilizar los checkbox de ma
 ### Estructura HTML compatible con diferentes navegadores:
 > HTML
 Descripción
+
 ```html
 <ul class="list">
     <li class="list__item">
