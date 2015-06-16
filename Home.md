@@ -1,10 +1,9 @@
 # Checkbox.css
 
-Checkbox.css es un conjunto de estilos útiles para estilizar los checkbox de manera sencilla. Se tienen dos estructuras HTML una compatible sólo con google chrome y otra compatible con varios navegadores.
+Checkbox.css es un conjunto de estilos útiles para estilizar los checkbox de manera sencilla.
 
 ### Estructura HTML compatible con diferentes navegadores:
 > HTML
-Descripción
 
 ```html
 <ul class="list">
